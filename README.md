@@ -1,6 +1,6 @@
 # Healthcare-Technologies
 <p align="center">
-  <img src="./banner_healthcare.png" alt="Healthcare Technologies Banner" width="100%">
+  <img src="./banner_github_1280x640.png" alt="Healthcare Technologies Banner" width="100%">
 </p>
 
 <h1 align="center">Healthcare Technologies</h1>
@@ -16,7 +16,7 @@
 <table>
   <tr>
     <td width="35%">
-      <img src="./smart_hospital.png" alt="Smart Hospital Automation" width="100%">
+      <img src="./smart_hospital(1).png" alt="Smart Hospital Automation" width="100%">
     </td>
     <td width="65%">
       <h3>Smart Hospital Automation</h3>
