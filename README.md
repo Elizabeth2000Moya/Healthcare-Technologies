@@ -34,7 +34,11 @@
       <img src="./virtual_reality.png" alt="Virtual Reality for Rehabilitation" width="100%">
     </td>
     <td width="65%">
-      <h3>Virtual Reality for Rehabilitation</h3>
+    <h3>
+  <a href="./Virtual-Reality-Rehabilitation/README.md">
+    Virtual Reality for Rehabilitation
+  </a>
+</h3>
       <p>
         Application of immersive virtual reality technologies to support physical rehabilitation and improve patient engagement during therapy.
       </p>
