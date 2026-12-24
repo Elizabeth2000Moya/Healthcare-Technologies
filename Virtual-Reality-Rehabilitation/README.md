@@ -175,16 +175,15 @@ The system successfully captured, monitored, and processed user movement data in
 
 ### Experimental Demonstration
 
-The following images illustrate the system's operation and experimental testing.
+The following images illustrate the experimental setup using Microsoft Kinect and Google Cardboard, as well as the virtual rehabilitation environment developed in Unity.
 
 <p align="center">
-  <img src="./images/result_1.png" width="48%">
-  <img src="./images/result_2.png" width="48%">
+  <img src="./experimental_setup.png" width="48%" alt="Experimental Setup">
+  <img src="./virtual_environment.png" width="48%" alt="Virtual Environment">
 </p>
 
 <p align="center">
-  <img src="./images/result_3.png" width="48%">
-  <img src="./images/result_4.png" width="48%">
+  <i>Experimental setup and virtual rehabilitation environment. AI-restored illustrations based on the original project images.</i>
 </p>
 
 ### Video Demonstrations
