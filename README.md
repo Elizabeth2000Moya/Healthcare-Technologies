@@ -31,7 +31,10 @@
 
   <tr>
     <td width="35%">
-      <img src="./virtual_reality.png" alt="Virtual Reality for Rehabilitation" width="100%">
+<a href="./Virtual-Reality-Rehabilitation/README.md">
+  <img src="https://raw.githubusercontent.com/Elizabeth2000Moya/Elizabeth2000Moya/main/virtual_reality.png" width="100%" alt="Virtual Reality for Rehabilitation">
+</a>
+      width="100%">
     </td>
     <td width="65%">
     <h3>
