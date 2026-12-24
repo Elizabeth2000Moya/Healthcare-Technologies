@@ -118,10 +118,14 @@ The Kinect sensor tracks 20 anatomical points, allowing the system to analyze bo
 
 Google Cardboard provides a low-cost immersive virtual reality experience through a smartphone and stereoscopic lenses.
 
-The stereoscopic visualization generates separate images for each eye, creating the perception of three-dimensional depth.
+Stereoscopic visualization generates separate images for each eye, creating the perception of three-dimensional depth.
 
 <p align="center">
-  <img src="./images/google_cardboard.png" width="50%" alt="Google Cardboard">
+  <img src="./stereoscopic_vision.png" width="85%" alt="Stereoscopic Vision">
+</p>
+
+<p align="center">
+  <i>Stereoscopic visualization of a virtual reality environment.</i>
 </p>
 
 ### Additional Hardware
