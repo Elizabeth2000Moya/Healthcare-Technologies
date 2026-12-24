@@ -105,13 +105,17 @@ The Microsoft Kinect sensor provides contactless human motion tracking through R
 
 The Kinect sensor tracks 20 anatomical points, allowing the system to analyze body movements without requiring handheld controllers or wearable motion sensors.
 
+### Human Motion Tracking
+
+The Microsoft Kinect sensor tracks 20 anatomical joints, allowing contactless human motion analysis in three-dimensional space.
+
 <p align="center">
-  <img src="./images/skeletal_tracking.png" width="35%" alt="Skeletal Tracking">
-  <img src="./images/coordinate_system.png" width="35%" alt="Kinect Coordinate System">
+  <img src="./skeletal_tracking.png" width="43%" alt="Skeletal Tracking">
+  <img src="./coordinate_system.png" width="48%" alt="Kinect Coordinate System">
 </p>
 
 <p align="center">
-  <i>Skeletal tracking and three-dimensional coordinate system.</i>
+  <i>Human skeletal tracking and Kinect three-dimensional coordinate system.</i>
 </p>
 
 ### Google Cardboard
