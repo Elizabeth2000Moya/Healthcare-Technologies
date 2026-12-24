@@ -182,14 +182,13 @@ The following images illustrate the system's operation and experimental testing.
 
 ### Video Demonstrations
 
-Video demonstrations of the system are available on my Instagram profile.
+Video demonstrations of the system are available on my LinkedIn profile.
 
 <p align="center">
-  <a href="https://www.instagram.com/liza.100000110111/">
-    <img src="https://img.shields.io/badge/View_on_Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  <a href="https://www.linkedin.com/in/elizabeth-moya-rodr%C3%ADguez-5a05ab294">
+    <img src="https://img.shields.io/badge/View_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
-
 ---
 
 [← Back to Healthcare Technologies](../README.md)
