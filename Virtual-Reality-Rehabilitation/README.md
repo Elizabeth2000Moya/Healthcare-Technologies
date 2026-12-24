@@ -84,9 +84,12 @@ The standing object avoidance exercise uses a 3 × 3 spatial matrix to configure
 The Microsoft Kinect sensor provides contactless human motion tracking through RGB imaging, infrared depth sensing and skeletal tracking.
 
 <p align="center">
-  <img src="./images/kinect_sensor.png" width="55%" alt="Microsoft Kinect">
+  <img src="./kinect_sensor.png" width="85%" alt="Microsoft Kinect Hardware Components">
 </p>
 
+<p align="center">
+  <i>Microsoft Kinect sensor and its main hardware components.</i>
+</p>
 | Parameter | Specification |
 |---|---|
 | RGB camera resolution | 640 × 480 pixels |
